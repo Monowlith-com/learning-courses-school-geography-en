@@ -2,9 +2,9 @@
 document_id: school_geography_en:sources
 series_id: school_geography_en:_index
 series_part: 105
-document_version: 1.0.2
+document_version: 1.0.3
 created: '2026-11-27'
-updated: '2026-11-30'
+updated: '2026-12-03'
 title: Sources – Geography
 author: Stephan Kühn
 document_type: Sources
@@ -246,6 +246,8 @@ References are consolidated by unique URL. Lesson links lead to the associated s
 - [WTO – Global Value Chain Development Report 2025 – Rewiring GVCs in a Changing Global Economy](https://www.wto.org/english/res_e/publications_e/gvcreport2025_e.htm) · Locator 8–13 · Last accessed: 2026-11-26 · Lessons: [M10-L3](30-M10-L03.md#S7), [M10-L5](30-M10-L05.md#S7)
 - [WTO – Trade in value added: what is the country of origin in an interconnected world?](https://www.wto.org/english/res_e/statis_e/miwi_e/background_paper_e.htm) · Locator 13–28, 44–48 · Last accessed: 2026-11-26 · Lessons: [M10-L3](30-M10-L03.md#S7), [M10-L5](30-M10-L05.md#S7), [M17-L3](30-M17-L03.md#S7)
 
+- [NOAA – What is the Atlantic Meridional Overturning Circulation (AMOC)?](https://oceanservice.noaa.gov/facts/amoc.html) · Lines 5–12; overturning and potential weakening · Last accessed: 2026-11-29 · Used in: [M13-L4](30-M13-L04.md)
+
 ## Curriculum and additional research references {#S3}
 
 These entries appear in the research or structural plan; they are not identified as direct lesson references.
@@ -275,7 +277,6 @@ These entries appear in the research or structural plan; they are not identified
 ## Navigation {#S4}
 
 [Course overview](20-Overview.md) · [Study path](50-Study-Path.md)
-
 
 ## Introduction – source mapping {#S5}
 
